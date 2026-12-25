@@ -11,6 +11,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "search": {
@@ -403,6 +405,10 @@
     "signin": "Giriş",
     "signinDetail": "İnsanların nasıl giriş yaptığı: şifreyle ya da kimlik sağlayıcınız üzerinden.",
     "tokens": "API anahtarları",
-    "tokensDetail": "Betikler ve bağlı ürünler için anahtarlar, her biri tek bir rol ve bir son kullanma tarihiyle."
+    "tokensDetail": "Betikler ve bağlı ürünler için anahtarlar, her biri tek bir rol ve bir son kullanma tarihiyle.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme."
   }
 }

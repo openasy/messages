@@ -11,6 +11,8 @@
     "members": "Members",
     "signIn": "Sign-in",
     "apiTokens": "API tokens",
+    "auditLog": "Audit log",
+    "backups": "Backups",
     "account": "Account"
   },
   "search": {
@@ -403,6 +405,10 @@
     "signin": "Sign-in",
     "signinDetail": "How people sign in: with a password, or through your identity provider.",
     "tokens": "API tokens",
-    "tokensDetail": "Tokens for scripts and the linked products, each with one role and an expiry."
+    "tokensDetail": "Tokens for scripts and the linked products, each with one role and an expiry.",
+    "audit-log": "Audit log",
+    "audit-logDetail": "Who did what, and what was refused.",
+    "backups": "Backups",
+    "backupsDetail": "Copies of this product's database, and how to restore one."
   }
 }

@@ -11,6 +11,8 @@
     "members": "Mitglieder",
     "signIn": "Anmeldung",
     "apiTokens": "API-Tokens",
+    "auditLog": "Audit-Protokoll",
+    "backups": "Sicherungen",
     "account": "Konto"
   },
   "search": {
@@ -403,6 +405,10 @@
     "signin": "Anmeldung",
     "signinDetail": "Wie man sich anmeldet: mit Passwort oder über Ihren Identitätsanbieter.",
     "tokens": "API-Tokens",
-    "tokensDetail": "Tokens für Skripte und die verknüpften Produkte, jeweils mit einer Rolle und einem Ablaufdatum."
+    "tokensDetail": "Tokens für Skripte und die verknüpften Produkte, jeweils mit einer Rolle und einem Ablaufdatum.",
+    "audit-log": "Audit-Protokoll",
+    "audit-logDetail": "Wer was getan hat und was abgelehnt wurde.",
+    "backups": "Sicherungen",
+    "backupsDetail": "Kopien der Datenbank dieses Produkts und wie man eine wiederherstellt."
   }
 }

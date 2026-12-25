@@ -184,6 +184,8 @@ Messages behind TLS.
 | `MESSAGES_CONFIG` | `/config/messages.yaml` | The file |
 | the file's key names | | Each provider's keys and each linked product's token |
 | `OPENASY_PRODUCTS` | | The install's other products, for the product switcher and for products without a `url` |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `MESSAGES_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `MESSAGES_DB` | `/data/messages.db` | SQLite file (WAL), on the `/data` volume |
 | `MESSAGES_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |
